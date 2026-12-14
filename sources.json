@@ -1,0 +1,14 @@
+[
+  {"name": "University of Lucknow: college vacancies", "url": "https://www.lkouniv.ac.in/article/en/vacancy-college?cd=MQAzADgAMgAwAA%3D%3D", "city": "Lucknow", "listing": true, "verified": true},
+  {"name": "Dr. RMLIMS Lucknow: recruitment", "url": "https://www.drrmlims.ac.in/recruitment", "city": "Lucknow", "listing": true, "verified": true},
+  {"name": "Delhi University", "url": "https://www.du.ac.in/", "city": "Delhi", "follow": true, "verified": false},
+  {"name": "Jawaharlal Nehru University", "url": "https://jnu.ac.in/", "city": "Delhi", "follow": true, "verified": false},
+  {"name": "Jamia Millia Islamia", "url": "https://www.jmi.ac.in/", "city": "Delhi", "follow": true, "verified": false},
+  {"name": "Ambedkar University Delhi", "url": "https://aud.ac.in/", "city": "Delhi", "follow": true, "verified": false},
+  {"name": "Amity University Noida", "url": "https://www.amity.edu/", "city": "Noida", "follow": true, "verified": false},
+  {"name": "Sharda University", "url": "https://www.sharda.ac.in/", "city": "Noida", "follow": true, "verified": false},
+  {"name": "Galgotias University", "url": "https://galgotiasuniversity.edu.in/", "city": "Noida", "follow": true, "verified": false},
+  {"name": "Gautam Buddha University", "url": "https://www.gbu.ac.in/", "city": "Noida", "follow": true, "verified": false},
+  {"name": "Shiv Nadar University", "url": "https://snu.edu.in/", "city": "Noida", "follow": true, "verified": false},
+  {"name": "Bennett University", "url": "https://www.bennett.edu.in/", "city": "Noida", "follow": true, "verified": false}
+]
